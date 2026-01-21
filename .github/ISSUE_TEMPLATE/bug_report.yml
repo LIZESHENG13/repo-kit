@@ -1,0 +1,24 @@
+name: Bug Report
+about: Report a reproducible bug
+labels: [bug]
+body:
+  - type: markdown
+    attributes:
+      value: |
+        Thanks for filing a bug report!
+  - type: textarea
+    id: what-happened
+    attributes:
+      label: What happened?
+      description: Tell us what you saw.
+      placeholder: Steps to reproduce, expected vs actual...
+    validations:
+      required: true
+  - type: textarea
+    id: logs
+    attributes:
+      label: Logs
+      description: Paste any relevant logs.
+      render: shell
+    validations:
+      required: false
