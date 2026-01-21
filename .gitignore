@@ -13,4 +13,4 @@ htmlcov/
 .mypy_cache/
 .ruff_cache/
 .temp/
-temp/
+temp/.DS_Store
